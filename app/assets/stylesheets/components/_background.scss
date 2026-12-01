@@ -1,0 +1,10 @@
+// Light, silky satin background in soft theater-drape reds.
+// The folds and threads are drawn in app/assets/images/drapes.svg.
+body {
+  min-height: 100vh;
+  background-color: #FBE6E7;
+  background-image: image-url("drapes.svg");
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+}

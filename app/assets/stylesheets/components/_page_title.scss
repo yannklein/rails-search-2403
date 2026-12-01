@@ -1,0 +1,21 @@
+// Marquee-style title: no panel, just strong type on the curtain
+.page-title {
+  margin: 3.5rem auto 2.5rem;
+  font-size: 2.8rem;
+  font-weight: 700;
+  letter-spacing: -0.01em;
+  color: #3A0E16;
+  text-align: center;
+  text-shadow: 0 0 24px rgba(255, 255, 255, 0.9); // soft glow for contrast on the drapes
+
+  // Short accent line under the title
+  &::after {
+    content: "";
+    display: block;
+    width: 56px;
+    height: 3px;
+    margin: 0.9rem auto 0;
+    border-radius: 2px;
+    background: #B3313F;
+  }
+}

@@ -1,0 +1,46 @@
+// Search bar: one rounded pill, frosted input + wine button.
+// Targets the #query field and the button right after it,
+// so the view's Bootstrap classes stay untouched.
+#query {
+  height: 48px;
+  padding: 0 1.4rem;
+  background: rgba(255, 255, 255, 0.8);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.9);
+  border-right: 0;
+  border-radius: 999px 0 0 999px;
+  box-shadow: 0 6px 20px rgba(110, 20, 36, 0.08);
+  color: #3A0E16;
+
+  &::placeholder {
+    color: #9a8589;
+  }
+
+  &:focus {
+    background: rgba(255, 255, 255, 0.95);
+    border-color: rgba(179, 49, 63, 0.35);
+    box-shadow: 0 0 0 3px rgba(179, 49, 63, 0.15), 0 6px 20px rgba(110, 20, 36, 0.08);
+  }
+}
+
+#query + .btn {
+  height: 48px;
+  padding: 0 1.6rem;
+  border: 0;
+  border-radius: 0 999px 999px 0;
+  background: #8E2232;
+  color: #fff;
+  font-weight: 600;
+  box-shadow: 0 6px 20px rgba(110, 20, 36, 0.18);
+  transition: background 0.2s ease;
+
+  &:hover,
+  &:focus {
+    background: #6E1424;
+  }
+
+  &:focus-visible {
+    box-shadow: 0 0 0 3px rgba(179, 49, 63, 0.3);
+  }
+}

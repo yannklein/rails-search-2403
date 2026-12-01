@@ -1,0 +1,20 @@
+<div class="container">
+  <h1 class="page-title">Yann's movie stash 🪎</h1>
+
+  <%# your form here %>
+
+  <div id="movies" class="movie-grid">
+    <% if @movies.any? %>
+      <% @movies.each do |movie| %>
+        <div class="movie-card">
+          <span class="movie-year"><%= movie.year %></span>
+          <h5><%= movie.title %></h5>
+          <p><%= movie.synopsis.truncate(100) %></p>
+          <a href="#">More →</a>
+        </div>
+      <% end %>
+    <% else %>
+      <em>Sorry, no movies found.</em>
+    <% end %>
+  </div>
+</div>
